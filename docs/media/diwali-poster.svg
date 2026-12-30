@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-labelledby="title desc">
+  <title id="title">Veyra — Light up your Diwali table</title>
+  <desc id="desc">The festive edit. A glowing brass lotus lamp beneath a floral arch. Explore the collection.</desc>
+  <defs>
+    <radialGradient id="light">
+      <stop stop-color="#efa542" stop-opacity=".75"/>
+      <stop offset="1" stop-color="#efa542" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="brass">
+      <stop stop-color="#ad6930"/>
+      <stop offset=".35" stop-color="#ffdb89"/>
+      <stop offset=".74" stop-color="#c18335"/>
+      <stop offset="1" stop-color="#eabe66"/>
+    </linearGradient>
+    <g id="flower" fill="none" stroke="#e7bb71" stroke-width="1.4">
+      <ellipse rx="8" ry="23"/>
+      <ellipse rx="8" ry="23" transform="rotate(45)"/>
+      <ellipse rx="8" ry="23" transform="rotate(90)"/>
+      <ellipse rx="8" ry="23" transform="rotate(135)"/>
+      <circle r="5" fill="#e7bb71"/>
+    </g>
+    <path id="ray" d="M0-108v-69m0-10v-7" stroke="#fcc770" stroke-width="2" stroke-linecap="round"/>
+    <g id="rays">
+      <use xlink:href="#ray"/>
+      <use xlink:href="#ray" transform="rotate(15)"/>
+      <use xlink:href="#ray" transform="rotate(30)"/>
+      <use xlink:href="#ray" transform="rotate(45)"/>
+      <use xlink:href="#ray" transform="rotate(60)"/>
+      <use xlink:href="#ray" transform="rotate(75)"/>
+      <use xlink:href="#ray" transform="rotate(90)"/>
+    </g>
+  </defs>
+  <rect width="1200" height="800" fill="#faf7f2"/>
+  <rect x="610" width="590" height="800" fill="#512e1f"/>
+  <rect x="25" y="25" width="1150" height="750" fill="none" stroke="#b58046" stroke-width="2"/>
+  <g id="copy" fill="#482f20" font-family="Georgia, serif" transform="translate(86)">
+    <text y="132" font-size="39" letter-spacing="9">VEYRA</text>
+    <path d="M0 253h58" stroke="#b58046" stroke-width="2"/>
+    <text x="76" y="260" font-family="Arial, sans-serif" letter-spacing="5" font-size="17">THE FESTIVE EDIT</text>
+    <text y="385" font-size="78" letter-spacing="-3">Light up your</text>
+    <text y="480" font-size="78" letter-spacing="-3"><tspan font-style="italic" fill="#975124">Diwali</tspan> table</text>
+    <text y="652" font-size="26">Explore the collection</text>
+    <path d="M0 668h288m-12-9 12 9-12 9" fill="none" stroke="#674528" stroke-width="2"/>
+  </g>
+  <g id="arch" transform="translate(905 400)">
+    <path d="M-225 300V-60Q-225-215-86-260Q-20-278 0-320Q20-278 86-260Q225-215 225-60V300Z" stroke="#dcb06b" fill="none" stroke-width="2"/>
+    <use xlink:href="#flower" y="-253"/>
+    <use xlink:href="#flower" x="-123" y="-177"/>
+    <use xlink:href="#flower" x="123" y="-177"/>
+    <use xlink:href="#flower" x="-167" y="239"/>
+    <use xlink:href="#flower" x="167" y="239"/>
+    <circle r="223" fill="url(#light)"/>
+    <use xlink:href="#rays"/>
+    <use xlink:href="#rays" transform="scale(-1 1)"/>
+  </g>
+  <g id="lamp" transform="translate(905 400)">
+    <path fill="#ffc247" d="M0 70C-72 27 1-30 0-113C13-41 73 26 0 70"/>
+    <path fill="#fff7cb" d="M0 70C-37 40 0 8 2-43C13 9 36 34 0 70"/>
+    <g fill="url(#brass)" stroke="#512e1f" stroke-width="3">
+      <path d="M-28 157Q-23 213-92 229L-98 241H98L92 229Q23 213 28 157Z"/>
+      <ellipse cy="84" rx="180" ry="21"/>
+      <path d="M0 179Q-124 177-180 80Q-89 93 0 179Q89 93 180 80Q124 177 0 179"/>
+      <path d="M0 179Q-81 166-100 65Q-39 85 0 179Q39 85 100 65Q81 166 0 179"/>
+      <path d="M0 179Q-85 115 0 58Q85 115 0 179"/>
+      <ellipse cy="179" rx="45" ry="9"/>
+    </g>
+  </g>
+</svg>

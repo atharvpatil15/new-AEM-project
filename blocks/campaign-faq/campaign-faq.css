@@ -1,0 +1,41 @@
+.campaign-faq details {
+  border-bottom: 1px solid #d4c6b7;
+  padding-block: 20px;
+  overflow-wrap: anywhere;
+}
+
+.campaign-faq details:first-child {
+  border-top: 1px solid #d4c6b7;
+}
+
+.campaign-faq summary {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  align-items: center;
+  cursor: pointer;
+  font: normal 1.35rem/1.4 Georgia, serif;
+}
+
+.campaign-faq summary::-webkit-details-marker {
+  display: none;
+}
+
+.campaign-faq summary::after {
+  content: "+";
+  color: #674528;
+  font: 1.6rem/1 var(--body-font-family);
+}
+
+.campaign-faq details[open] summary::after {
+  content: "−";
+}
+
+.campaign-faq details > div {
+  max-width: 70ch;
+}
+
+.campaign-faq a:any-link {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}

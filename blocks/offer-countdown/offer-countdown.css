@@ -1,0 +1,71 @@
+main .offer-countdown-container .offer-countdown-wrapper {
+  max-width: none;
+  padding: 0;
+}
+
+.offer-countdown:not([hidden]) {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px 8vw;
+  padding: 22px 24px;
+  background: #432d20;
+  color: #efd9bf;
+  text-align: center;
+  font-size: 0.88rem;
+  overflow-wrap: anywhere;
+}
+
+.offer-countdown [role="status"] {
+  color: #fffaf1;
+  font: normal clamp(1.3rem, 2vw, 1.7rem)/1.3 Georgia, serif;
+  margin-bottom: 4px;
+}
+
+.offer-countdown p {
+  margin: 0;
+  text-wrap: balance;
+}
+
+.offer-countdown .offer-clock {
+  display: flex;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: #f6d5a7;
+  font-size: 0.64rem;
+}
+
+.offer-countdown span {
+  min-width: clamp(56px, 7vw, 92px);
+}
+
+.offer-countdown span + span {
+  border-left: 1px solid #816348;
+}
+
+.offer-countdown b {
+  display: block;
+  font: normal 2rem/1.2 Georgia, serif;
+  font-variant-numeric: tabular-nums;
+  color: #fffaf1;
+}
+
+@media (width >= 760px) {
+  .offer-countdown > div:first-child {
+    position: relative;
+    padding-left: 70px;
+    text-align: left;
+  }
+
+  .offer-countdown > div:first-child::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: calc(50% - 22px);
+    width: 50px;
+    height: 44px;
+    background: #efc585;
+    mask: url("/icons/lotus.svg") center / contain no-repeat;
+  }
+}

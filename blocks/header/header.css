@@ -271,3 +271,63 @@ header nav .nav-sections .nav-drop > button[aria-expanded='false'] + ul {
 header nav .nav-tools {
   grid-area: tools;
 }
+
+.veyra .header nav {
+  color: #442b1d;
+  font-size: 0.95rem;
+}
+
+.veyra .header .nav-brand a {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  font: normal 1.9rem/1 Georgia, serif;
+  text-decoration: none;
+}
+
+.veyra .header .nav-brand a::before {
+  content: "";
+  width: 38px;
+  height: 36px;
+  background: url("/icons/lotus.svg") center / contain no-repeat;
+}
+
+.veyra .header .nav-tools a {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.veyra .header .nav-tools a::after {
+  content: "";
+  width: 18px;
+  height: 18px;
+  background: currentcolor;
+  mask: url("/icons/arrow-right.svg") center / contain no-repeat;
+  transform: rotate(-45deg);
+}
+
+@media (width < 600px) {
+  .veyra .header .nav-brand {
+    justify-self: center;
+    margin-right: 20px;
+  }
+
+  .veyra .header nav[aria-expanded="false"] .nav-tools {
+    display: none;
+  }
+}
+
+@media (width >= 900px) {
+  .veyra .header .nav-sections ul {
+    justify-content: center;
+    gap: 40px;
+    font-size: 0.95rem;
+  }
+
+  .veyra .header .nav-sections ul > li {
+    font-weight: 400;
+  }
+}
